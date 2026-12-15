@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Floating soft drop shadow -->
+    <path
+        android:fillColor="#340F172A"
+        android:pathData="M16.1,15.3h-0.79l-0.28,-0.27C16.01,13.89 16.6,12.41 16.6,10.8 16.6,7.21 13.69,4.3 10.1,4.3S3.6,7.21 3.6,10.8 6.51,17.3 10.1,17.3c1.61,0 3.09,-0.59 4.23,-1.57l0.27,0.28v0.79l5,4.99L21.09,20.3l-4.99,-5z" />
+    <!-- Translucent 3D glass lens fill -->
+    <path
+        android:pathData="M9.5,4.5C6.74,4.5 4.5,6.74 4.5,9.5C4.5,12.26 6.74,14.5 9.5,14.5C12.26,14.5 14.5,12.26 14.5,9.5C14.5,6.74 12.26,4.5 9.5,4.5Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="14"
+                android:endY="14"
+                android:startX="5"
+                android:startY="5"
+                android:type="linear">
+                <item android:color="#80FFFFFF" android:offset="0" />
+                <item android:color="#4038BDF8" android:offset="0.55" />
+                <item android:color="#550284C7" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Curved specular glass glint inside lens -->
+    <path
+        android:fillColor="#B8FFFFFF"
+        android:pathData="M6.4,8.6C6.7,6.9 8.1,5.7 9.8,5.7C10.5,5.7 11.1,5.9 11.6,6.3C10.9,6.9 9.7,6.7 8.6,7.2C7.6,7.6 6.9,8.4 6.5,9.4C6.4,9.1 6.35,8.85 6.4,8.6Z" />
+    <!-- 3D extruded lower bevel edge -->
+    <path
+        android:fillColor="#FF075985"
+        android:pathData="M15.65,14.55h-0.79l-0.28,-0.27C15.56,13.14 16.15,11.66 16.15,10.05 16.15,6.46 13.24,3.55 9.65,3.55S3.15,6.46 3.15,10.05 6.06,16.55 9.65,16.55c1.61,0 3.09,-0.59 4.23,-1.57l0.27,0.28v0.79l4.9,4.9 1.49,-1.49 -4.89,-4.91zM9.65,14.45C7.22,14.45 5.25,12.48 5.25,10.05S7.22,5.65 9.65,5.65 14.05,7.62 14.05,10.05 12.08,14.45 9.65,14.45z" />
+    <!-- Main 3D glossy gradient frame & handle -->
+    <path
+        android:pathData="M15.5,14h-0.79l-0.28,-0.27C15.41,12.59 16,11.11 16,9.5 16,5.91 13.09,3 9.5,3S3,5.91 3,9.5 5.91,16 9.5,16c1.61,0 3.09,-0.59 4.23,-1.57l0.27,0.28v0.79l4.85,4.85c0.42,0.42 1.1,0.42 1.52,0l0.02,-0.02c0.42,-0.42 0.42,-1.1 0,-1.52L15.5,14zM9.5,13.85C7.1,13.85 5.15,11.9 5.15,9.5S7.1,5.15 9.5,5.15 13.85,7.1 13.85,9.5 11.9,13.85 9.5,13.85z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="20"
+                android:endY="20"
+                android:startX="3.5"
+                android:startY="3.5"
+                android:type="linear">
+                <item android:color="#FF7DD3FC" android:offset="0" />
+                <item android:color="#FF0284C7" android:offset="0.48" />
+                <item android:color="#FF0369A1" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Upper-left specular rim highlight -->
+    <path
+        android:pathData="M4.2,9.3C4.2,6.4 6.55,4.05 9.45,4.05C11.15,4.05 12.66,4.85 13.62,6.1"
+        android:strokeColor="#B8FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="0.95" />
+</vector>

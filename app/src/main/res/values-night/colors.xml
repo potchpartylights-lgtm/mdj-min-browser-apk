@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark mode widget text colors -->
+    <color name="widget_search_hint_text">#FFE2E8F0</color>
+    <color name="widget_chip_text">#FFF1F5F9</color>
+    <color name="widget_badge_text">#FFFFFFFF</color>
+</resources>

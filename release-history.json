@@ -1,0 +1,162 @@
+{
+  "applicationId": "com.mdj.minibrowser",
+  "appName": "MDJ Mini Browser",
+  "currentVersionCode": 19,
+  "currentVersionName": "1.18",
+  "apkDirectory": "APK",
+  "apkFilenamePattern": "MDJ-Mini-Browser-v[VERSION].apk",
+  "releases": [
+    {
+      "versionCode": 2,
+      "versionName": "1.01",
+      "filename": "MDJ-Mini-Browser-v1.01.apk",
+      "sizeBytes": 13926058,
+      "certSha256": "43ccb2225fc9e4abf635293462f2b972cd2861e26565805822c53da83d2a3810",
+      "builtAtUtc": "2026-12-08T08:45:04.554976+00:00"
+    },
+    {
+      "versionCode": 3,
+      "versionName": "1.02",
+      "filename": "MDJ-Mini-Browser-v1.02.apk",
+      "sizeBytes": 14057130,
+      "certSha256": "43ccb2225fc9e4abf635293462f2b972cd2861e26565805822c53da83d2a3810",
+      "builtAtUtc": "2026-12-09T08:14:08.094498+00:00"
+    },
+    {
+      "versionCode": 4,
+      "versionName": "1.03",
+      "filename": "MDJ-Mini-Browser-v1.03.apk",
+      "sizeBytes": 14100102,
+      "certSha256": "43ccb2225fc9e4abf635293462f2b972cd2861e26565805822c53da83d2a3810",
+      "builtAtUtc": "2026-12-10T17:19:07.226035+00:00"
+    },
+    {
+      "versionCode": 5,
+      "versionName": "1.04",
+      "filename": "MDJ-Mini-Browser-v1.04.apk",
+      "sizeBytes": 14151878,
+      "certSha256": "43ccb2225fc9e4abf635293462f2b972cd2861e26565805822c53da83d2a3810",
+      "builtAtUtc": "2026-12-11T08:26:12.104257+00:00"
+    },
+    {
+      "versionCode": 6,
+      "versionName": "1.05",
+      "filename": "MDJ-Mini-Browser-v1.05.apk",
+      "sizeBytes": 14168266,
+      "certSha256": "43ccb2225fc9e4abf635293462f2b972cd2861e26565805822c53da83d2a3810",
+      "builtAtUtc": "2026-12-11T17:31:05.713528+00:00"
+    },
+    {
+      "versionCode": 7,
+      "versionName": "1.06",
+      "filename": "MDJ-Mini-Browser-v1.06.apk",
+      "sizeBytes": 14283115,
+      "certSha256": "43ccb2225fc9e4abf635293462f2b972cd2861e26565805822c53da83d2a3810",
+      "builtAtUtc": "2026-12-12T08:12:40.969438+00:00"
+    },
+    {
+      "versionCode": 8,
+      "versionName": "1.07",
+      "filename": "MDJ-Mini-Browser-v1.07.apk",
+      "sizeBytes": 14283111,
+      "certSha256": "43ccb2225fc9e4abf635293462f2b972cd2861e26565805822c53da83d2a3810",
+      "builtAtUtc": "2026-12-12T08:34:31.417976+00:00"
+    },
+    {
+      "versionCode": 9,
+      "versionName": "1.08",
+      "filename": "MDJ-Mini-Browser-v1.08.apk",
+      "sizeBytes": 14283115,
+      "certSha256": "43ccb2225fc9e4abf635293462f2b972cd2861e26565805822c53da83d2a3810",
+      "builtAtUtc": "2026-12-12T08:50:24.734344+00:00"
+    },
+    {
+      "versionCode": 10,
+      "versionName": "1.09",
+      "filename": "MDJ-Mini-Browser-v1.09.apk",
+      "sizeBytes": 14283111,
+      "certSha256": "43ccb2225fc9e4abf635293462f2b972cd2861e26565805822c53da83d2a3810",
+      "builtAtUtc": "2026-12-12T09:07:42.961788+00:00"
+    },
+    {
+      "versionCode": 11,
+      "versionName": "1.10",
+      "filename": "MDJ-Mini-Browser-v1.10.apk",
+      "sizeBytes": 14283111,
+      "certSha256": "43ccb2225fc9e4abf635293462f2b972cd2861e26565805822c53da83d2a3810",
+      "builtAtUtc": "2026-12-12T09:17:43.206998+00:00"
+    },
+    {
+      "versionCode": 12,
+      "versionName": "1.11",
+      "filename": "MDJ-Mini-Browser-v1.11.apk",
+      "sizeBytes": 14332263,
+      "certSha256": "43ccb2225fc9e4abf635293462f2b972cd2861e26565805822c53da83d2a3810",
+      "builtAtUtc": "2026-12-12T18:17:19.928351+00:00"
+    },
+    {
+      "versionCode": 13,
+      "versionName": "1.12",
+      "filename": "MDJ-Mini-Browser-v1.12.apk",
+      "sizeBytes": 14348647,
+      "certSha256": "43ccb2225fc9e4abf635293462f2b972cd2861e26565805822c53da83d2a3810",
+      "builtAtUtc": "2026-12-13T08:21:38.863679+00:00"
+    },
+    {
+      "versionCode": 14,
+      "versionName": "1.13",
+      "filename": "MDJ-Mini-Browser-v1.13.apk",
+      "sizeBytes": 14365135,
+      "certSha256": "43ccb2225fc9e4abf635293462f2b972cd2861e26565805822c53da83d2a3810",
+      "builtAtUtc": "2026-12-13T23:48:31.355130+00:00"
+    },
+    {
+      "versionCode": 15,
+      "versionName": "1.14",
+      "filename": "MDJ-Mini-Browser-v1.14.apk",
+      "sizeBytes": 14381775,
+      "certSha256": "43ccb2225fc9e4abf635293462f2b972cd2861e26565805822c53da83d2a3810",
+      "builtAtUtc": "2026-12-14T00:18:08.495219+00:00"
+    },
+    {
+      "versionCode": 16,
+      "versionName": "1.15",
+      "filename": "MDJ-Mini-Browser-v1.15.apk",
+      "sizeBytes": 14381775,
+      "certSha256": "43ccb2225fc9e4abf635293462f2b972cd2861e26565805822c53da83d2a3810",
+      "builtAtUtc": "2026-12-14T00:56:04.376646+00:00"
+    },
+    {
+      "versionCode": 17,
+      "versionName": "1.16",
+      "filename": "MDJ-Mini-Browser-v1.16.apk",
+      "sizeBytes": 14353435,
+      "certSha256": "43ccb2225fc9e4abf635293462f2b972cd2861e26565805822c53da83d2a3810",
+      "builtAtUtc": "2026-12-14T08:34:10.581024+00:00"
+    },
+    {
+      "versionCode": 17,
+      "versionName": "1.16",
+      "filename": "MDJ-Mini-Browser-v1.16.apk",
+      "sizeBytes": 14353435,
+      "certSha256": "43ccb2225fc9e4abf635293462f2b972cd2861e26565805822c53da83d2a3810",
+      "builtAtUtc": "2026-12-14T08:39:49.402339+00:00"
+    },
+    {
+      "versionCode": 18,
+      "versionName": "1.17",
+      "filename": "MDJ-Mini-Browser-v1.17.apk",
+      "sizeBytes": 14353439,
+      "certSha256": "43ccb2225fc9e4abf635293462f2b972cd2861e26565805822c53da83d2a3810",
+      "builtAtUtc": "2026-12-14T09:50:21.713857+00:00"
+    },
+    {
+      "versionCode": 19,
+      "versionName": "1.18",
+      "filename": "MDJ-Mini-Browser-v1.18.apk",
+      "sizeBytes": 14418975,
+      "certSha256": "43ccb2225fc9e4abf635293462f2b972cd2861e26565805822c53da83d2a3810",
+      "builtAtUtc": "2026-12-15T11:39:14.265727+00:00"
+    }
+  ]
+}

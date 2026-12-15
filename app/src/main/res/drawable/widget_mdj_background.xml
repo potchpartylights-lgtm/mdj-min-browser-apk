@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Soft outer ambient floating shadow -->
+    <item android:top="2dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#1E0F172A" />
+            <corners android:radius="26dp" />
+        </shape>
+    </item>
+    <!-- Frosted 3D glass container -->
+    <item android:bottom="2dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="135"
+                android:centerColor="#EBF4F8FF"
+                android:endColor="#E6E0ECFC"
+                android:startColor="#F5FFFFFF" />
+            <corners android:radius="24dp" />
+            <stroke
+                android:width="1dp"
+                android:color="#B3FFFFFF" />
+        </shape>
+    </item>
+    <!-- Upper-edge glossy specular sheen -->
+    <item
+        android:bottom="36dp"
+        android:left="2dp"
+        android:right="2dp"
+        android:top="1dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:endColor="#00FFFFFF"
+                android:startColor="#70FFFFFF" />
+            <corners
+                android:bottomLeftRadius="6dp"
+                android:bottomRightRadius="6dp"
+                android:topLeftRadius="23dp"
+                android:topRightRadius="23dp" />
+        </shape>
+    </item>
+</layer-list>

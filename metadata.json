@@ -1,0 +1,8 @@
+{
+  "name": "Remix MDJ Mini Browser",
+  "description": "Fast, lightweight glassmorphic Android mini browser with tabs, bookmarks, local browsing history, custom homepage, and secure WebView rendering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

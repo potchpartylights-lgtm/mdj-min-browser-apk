@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">MDJ Mini Browser</string>
+    <string name="homepage_title">MDJ Mini</string>
+    <string name="homepage_subtitle">Private • Lightweight • Fast</string>
+    <string name="search_or_enter_url">Search Google or type URL</string>
+    <string name="tab_switcher_title">Open Tabs</string>
+    <string name="bookmarks_title">Bookmarks</string>
+    <string name="history_title">Browsing History</string>
+    <string name="downloads_title">Downloads</string>
+    <string name="widget_name">MDJ Search &amp; Quick Bar</string>
+    <string name="widget_description">Quickly search the web, open a new tab, or jump to your bookmarks and downloads in MDJ Mini Browser.</string>
+    <string name="widget_search_hint">Search or type URL</string>
+    <string name="widget_search_action">Search or enter website address</string>
+    <string name="widget_new_tab">New Tab</string>
+    <string name="widget_bookmarks">Bookmarks</string>
+    <string name="widget_downloads">Downloads</string>
+    <string name="browsing_mode_title">Browsing Mode</string>
+    <string name="browsing_mode_automatic">Automatic</string>
+    <string name="browsing_mode_mobile">Mobile</string>
+    <string name="browsing_mode_desktop">Desktop</string>
+    <string name="switch_to_desktop_view">Switch to Desktop View</string>
+    <string name="switch_to_mobile_view">Switch to Mobile View</string>
+    <string name="irritator_code_field_label">Access Code</string>
+    <string name="irritator_code_field_placeholder">Enter unlock code</string>
+    <string name="irritator_submit_code">SUBMIT CODE</string>
+    <string name="irritator_request_code_email">REQUEST CODE BY EMAIL</string>
+    <string name="irritator_request_code_whatsapp">REQUEST CODE BY WHATSAPP</string>
+    <string name="irritator_stage_six_lockout_subtitle">PERMANENT LOCKOUT — ACCESS CODE REQUIRED</string>
+    <string name="irritator_temporary_countdown_label">Temporary interruption • %1$ds remaining</string>
+</resources>
